@@ -8,14 +8,18 @@
 | Javier Acevedo   | ja.acevedob1@uniandes.edu.co  | Javier-andres-dev|
 
 
-## Vinilos
+# Vinilos
 
-* ### [Inception](https://github.com/jhosalarcon/MISW-4203/wiki/Inception)
+## [Inception](https://github.com/jhosalarcon/MISW-4203/wiki/Inception)
 
-* ### [Sprint 1](https://github.com/jhosalarcon/MISW-4203/wiki/Sprint-1)
+- [Board](https://github.com/users/jhosalarcon/projects/4/views/1)
 
-* ### [Sprint 2](https://github.com/jhosalarcon/MISW-4203/wiki/Sprint-2)
+- [Backlog](https://github.com/jhosalarcon/MISW-4203/issues) 
 
-* ### [Sprint 3](https://github.com/jhosalarcon/MISW-4203/wiki/Sprint-3)
+## [Sprint 1](https://github.com/jhosalarcon/MISW-4203/wiki/Sprint-1)
+
+## [Sprint 2](https://github.com/jhosalarcon/MISW-4203/wiki/Sprint-2)
+
+## [Sprint 3](https://github.com/jhosalarcon/MISW-4203/wiki/Sprint-3)
 
 ***
