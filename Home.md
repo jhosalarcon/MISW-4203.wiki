@@ -9,6 +9,9 @@
 
 
 ## Vinilos
+
+* [Board](https://github.com/users/jhosalarcon/projects/4/views/1)
+
 * [Inception](https://github.com/jhosalarcon/MISW-4203/wiki/Inception)
 
 * [Sprint 1](https://github.com/jhosalarcon/MISW-4203/wiki/Sprint-1)
