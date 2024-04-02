@@ -7,6 +7,7 @@
 | Erik Olier   | e.olierq@uniandes.edu.co   | Erikolierq   | 
 | Javier Acevedo   | ja.acevedob1@uniandes.edu.co  | Javier-andres-dev|
 
+**Franja de horario definida para reuniones:** Cada lunes 7pm (Hora Colombia)
 
 # Vinilos
 
