@@ -1,3 +1,13 @@
 - [Board](https://github.com/users/jhosalarcon/projects/4/views/1)
 
 - [Backlog](https://github.com/jhosalarcon/MISW-4203/issues) 
+
+- [Wireframes](https://www.figma.com/file/sq3U05YBAeuqH5Tk3T41cZ/UX%2FUI?type=design&node-id=0-1&mode=design)
+
+### Reuniones semana 1:
+- [Parte 1](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_alarcon2_uniandes_edu_co/Ed6VrJiqRf1Cs3DRSYUv7dEBPT_jhq543z-kVmNcsZvg8w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=kR6NUI)
+- [Parte 2](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_alarcon2_uniandes_edu_co/Ed6VrJiqRf1Cs3DRSYUv7dEBPT_jhq543z-kVmNcsZvg8w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=kR6NUI)
+
+### Reuniones semana 2:
+- [Parte 1](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_alarcon2_uniandes_edu_co/EZ3aU884CNxBhn8M6vPH0E0ByddE0RhMZ2eTj22MNiL5IQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=I1Mmyq)
+- [Parte 2](https://uniandes-my.sharepoint.com/:v:/g/personal/d_caycedod_uniandes_edu_co/EfGr1R7BWatAtCas0hhXl7UBoaJw4HYnf4EVnNt0T6aNxA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=nh8pMq)
