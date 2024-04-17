@@ -17,7 +17,7 @@
 
 - [Backlog](https://github.com/jhosalarcon/MISW-4203/issues) 
 
-- [Wireframes](https://www.figma.com/file/sq3U05YBAeuqH5Tk3T41cZ/UX%2FUI?type=design&node-id=0-1&mode=design)
+- [Diseño UX/UI](https://www.figma.com/file/sq3U05YBAeuqH5Tk3T41cZ/UX%2FUI?type=design&node-id=0-1&mode=design)
 
 ### Reuniones semana 1:
 - [Parte 1](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_alarcon2_uniandes_edu_co/Ed6VrJiqRf1Cs3DRSYUv7dEBPT_jhq543z-kVmNcsZvg8w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=kR6NUI)
