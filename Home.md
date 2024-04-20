@@ -34,8 +34,9 @@
 ## [Sprint 1](https://github.com/jhosalarcon/MISW-4203/wiki/Sprint-1)
 
 ### Reuniones semana 3:
-- [Parte 1](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_alarcon2_uniandes_edu_co/Ea-tmXblnntEqZeIh9FiHfYBXpcDvCbBnYdvBRf8RRsG0w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=XloTGy)
+- [Reunión grupal](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_alarcon2_uniandes_edu_co/Ea-tmXblnntEqZeIh9FiHfYBXpcDvCbBnYdvBRf8RRsG0w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=XloTGy)
 
+### Documentos:
 - [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/d_caycedod_uniandes_edu_co/Ea97JFQleJFLgQEqaNf5WvMBB8rpdn-5SLnuB21mrLrSkA?e=AGPzk9)
 
 
