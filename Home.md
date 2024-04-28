@@ -41,7 +41,7 @@
 ### Documentos:
 - [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/d_caycedod_uniandes_edu_co/Ea97JFQleJFLgQEqaNf5WvMBB8rpdn-5SLnuB21mrLrSkA?e=AGPzk9)
 
-## Arquitectura: 
+## [Arquitectura](https://github.com/jhosalarcon/MISW-4203/wiki/Arquitectura)
 - #### Diagrama de componentes:
 ![image](https://github.com/jhosalarcon/MISW-4203/assets/142247077/6a4240d3-be50-49c6-9030-4d8600686a73)
 - #### Diagrama de clases: 
