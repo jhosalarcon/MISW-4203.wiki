@@ -51,6 +51,8 @@
 
 
 ## [Sprint 2](https://github.com/jhosalarcon/MISW-4203/wiki/Sprint-2)
+### Reuniones semana 5:
+[Reunión grupal](https://uniandes-my.sharepoint.com/:v:/g/personal/d_caycedod_uniandes_edu_co/EdwDZSphPJRCrgaqKeyXIuwBnV5TE39b1aGmjohsyy0TKg?e=RxwLK2&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 ## [Sprint 3](https://github.com/jhosalarcon/MISW-4203/wiki/Sprint-3)
 
