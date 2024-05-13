@@ -52,14 +52,17 @@
 
 ## [Sprint 2](https://github.com/jhosalarcon/MISW-4203/wiki/Sprint-2)
 
-### Reuniones semana 5:
+- [Reuniones semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/d_caycedod_uniandes_edu_co/EdwDZSphPJRCrgaqKeyXIuwBnV5TE39b1aGmjohsyy0TKg?e=RxwLK2&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
-- [Reunión grupal](https://uniandes-my.sharepoint.com/:v:/g/personal/d_caycedod_uniandes_edu_co/EdwDZSphPJRCrgaqKeyXIuwBnV5TE39b1aGmjohsyy0TKg?e=RxwLK2&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+- [Reuniones semana 6](Link)
 
 - [Retrospectiva Sprint 1 Video](https://uniandes-my.sharepoint.com/:v:/g/personal/d_caycedod_uniandes_edu_co/Ee-b_vpFg_1JkbQa2x_oHS0BjtIH_B51putnUBHHCRMwXA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=1sESs9)
 
 - **Retrospectiva Sprint 1 Miro**
 ![RetroS1](https://github.com/jhosalarcon/MISW-4203/assets/9093509/cec34fe0-a15f-4310-bd4b-37c507f4fa13)
+
+- Burndown char
+
 
 
 ## [Sprint 3](https://github.com/jhosalarcon/MISW-4203/wiki/Sprint-3)
