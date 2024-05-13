@@ -73,6 +73,8 @@
 # Estrategia y resultado de pruebas Sprint 2
 [Estrategia y resultado de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/e_olierq_uniandes_edu_co/ESU9QosvGQlEobC9xjIHUpABlb_eA8UY-SU_Nxernm968A?e=axReSV)
 
+* Wiki de micro-optimizaciones: https://uniandes-my.sharepoint.com/:b:/g/personal/ja_alarcon2_uniandes_edu_co/EVR4LVB_kSVIpC-Q4slZRnIBp5fSSUq1BOaEeZMdwPHPDw?e=NMR7IU
+
 ***
 
 ## [Sprint 3](https://github.com/jhosalarcon/MISW-4203/wiki/Sprint-3)
