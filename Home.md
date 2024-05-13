@@ -63,7 +63,8 @@
 
 * Burndown chart Sprint 1 
 
-![2](https://github.com/jhosalarcon/MISW-4203/assets/9093509/df357246-c160-4248-91ab-2339a5003250)
+![1](https://github.com/jhosalarcon/MISW-4203/assets/9093509/c83bf453-f8b1-4de1-8786-b89f782a06ba)
+![2](https://github.com/jhosalarcon/MISW-4203/assets/9093509/d691d307-be44-40fd-b908-f36883d554bb)
 
 
 * [Reflexión sobre la estimación sprint 1](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_alarcon2_uniandes_edu_co/ESZ3VsRAYmBCgldW-4XSwFsBK9a64iBHaxzvtO4S-EnvHA?e=2E6NZq)
