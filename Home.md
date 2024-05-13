@@ -67,7 +67,7 @@
 ![2](https://github.com/jhosalarcon/MISW-4203/assets/9093509/d691d307-be44-40fd-b908-f36883d554bb)
 
 
-* [Reflexión sobre la estimación sprint 1](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_alarcon2_uniandes_edu_co/ESZ3VsRAYmBCgldW-4XSwFsBK9a64iBHaxzvtO4S-EnvHA?e=2E6NZq)
+* [Reflexión sobre la estimación sprint 1](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_alarcon2_uniandes_edu_co/EVBEkkHIfotBgTi1ScBlhlAB9gecYqvg5DtKankJ0tg1UA?e=Ocpo9f)
 
 ***
 
