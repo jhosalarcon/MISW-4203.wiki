@@ -2,7 +2,7 @@
 
 - [Reuniones semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/d_caycedod_uniandes_edu_co/EdwDZSphPJRCrgaqKeyXIuwBnV5TE39b1aGmjohsyy0TKg?e=RxwLK2&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
-- [Reuniones semana 6](Link)
+- [Reuniones semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/e_olierq_uniandes_edu_co/EbIxFCOsvONHmG6Dgbdw5qIBXPx0qcpMZ4Xr3Evu88OAzg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=eHFxLC)
 
 - [Retrospectiva Sprint 1 Video](https://uniandes-my.sharepoint.com/:v:/g/personal/d_caycedod_uniandes_edu_co/Ee-b_vpFg_1JkbQa2x_oHS0BjtIH_B51putnUBHHCRMwXA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=1sESs9)
 
