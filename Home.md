@@ -61,7 +61,7 @@
 - **Retrospectiva Sprint 1 Miro**
 ![RetroS1](https://github.com/jhosalarcon/MISW-4203/assets/9093509/cec34fe0-a15f-4310-bd4b-37c507f4fa13)
 
-### Burndown char Sprint 1 
+* Burndown char Sprint 1 
 
 * [Reflexión sobre la estimación sprint 1](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_alarcon2_uniandes_edu_co/ESZ3VsRAYmBCgldW-4XSwFsBK9a64iBHaxzvtO4S-EnvHA?e=2E6NZq)
 
