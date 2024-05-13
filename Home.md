@@ -63,7 +63,7 @@
 
 ### Burndown char Sprint 1 
 
-### [Reflexión sobre la estimación sprint 1](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_alarcon2_uniandes_edu_co/ESZ3VsRAYmBCgldW-4XSwFsBK9a64iBHaxzvtO4S-EnvHA?e=2E6NZq)
+* [Reflexión sobre la estimación sprint 1](https://uniandes-my.sharepoint.com/:w:/g/personal/ja_alarcon2_uniandes_edu_co/ESZ3VsRAYmBCgldW-4XSwFsBK9a64iBHaxzvtO4S-EnvHA?e=2E6NZq)
 
 
 
