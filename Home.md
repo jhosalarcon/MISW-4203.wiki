@@ -71,6 +71,8 @@
 
 ***
 
+*Estrategia y resultado de pruebas
+[Estrategia y resultado de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/e_olierq_uniandes_edu_co/ESU9QosvGQlEobC9xjIHUpABlb_eA8UY-SU_Nxernm968A?e=axReSV)
 
 ## [Sprint 3](https://github.com/jhosalarcon/MISW-4203/wiki/Sprint-3)
 
