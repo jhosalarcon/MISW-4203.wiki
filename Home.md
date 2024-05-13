@@ -70,7 +70,7 @@
 * [Reflexión sobre la estimación sprint 1](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_alarcon2_uniandes_edu_co/EVBEkkHIfotBgTi1ScBlhlAB9gecYqvg5DtKankJ0tg1UA?e=Ocpo9f)
 
 
-*Estrategia y resultado de pruebas
+# Estrategia y resultado de pruebas Sprint 2
 [Estrategia y resultado de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/e_olierq_uniandes_edu_co/ESU9QosvGQlEobC9xjIHUpABlb_eA8UY-SU_Nxernm968A?e=axReSV)
 
 ***
