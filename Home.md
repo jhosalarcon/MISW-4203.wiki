@@ -79,7 +79,7 @@
 
 - [Reuniones semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_alarcon2_uniandes_edu_co/ET2Wb7bgEuFOtgSjAfDIZLgBgfcpwAbRVIr-Ga2VYDobpw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SKWUjr)
 
-- [Reuniones semana 7](Pendiente)
+- [Reuniones semana 8](Pendiente)
 
 ### Retrospectiva Sprint 2 
 
