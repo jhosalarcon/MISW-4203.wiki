@@ -78,3 +78,9 @@
 ## [Sprint 3](https://github.com/jhosalarcon/MISW-4203/wiki/Sprint-3)
 
 - [Reuniones semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_alarcon2_uniandes_edu_co/ET2Wb7bgEuFOtgSjAfDIZLgBgfcpwAbRVIr-Ga2VYDobpw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SKWUjr)
+
+- Retrospectiva Sprint 2 
+
+-Imagen ![RetroS1 (1)](https://github.com/jhosalarcon/MISW-4203/assets/9093509/7248008b-a4b2-425a-acb0-ed7ce1a6b0b7)
+
+-[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/e_olierq_uniandes_edu_co/EWG3Knd0Q91KuSZkYs_iWHcBxvc1XPyKNTwq-neSFn_sUw?e=DqYuip&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
