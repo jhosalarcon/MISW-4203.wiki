@@ -98,4 +98,4 @@
 * Wiki de micro-optimizaciones: https://uniandes-my.sharepoint.com/:b:/g/personal/ja_alarcon2_uniandes_edu_co/EVR4LVB_kSVIpC-Q4slZRnIBp5fSSUq1BOaEeZMdwPHPDw?e=NMR7IU
 
 * Gráfica de velocidad 
-<img width="590" alt="image" src="https://github.com/jhosalarcon/MISW-4203/assets/9093509/9e4258f3-4ad6-40c4-b5bb-9f28574761e3">
+<img width="570" alt="image" src="https://github.com/jhosalarcon/MISW-4203/assets/9093509/d967bc63-e9ff-4058-91ba-ccdb4397b1f6">
