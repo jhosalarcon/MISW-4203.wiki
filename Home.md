@@ -92,6 +92,7 @@
 
 - [Reflexión sobre la estimación del sprint 2.pdf](https://github.com/jhosalarcon/MISW-4203/files/15447824/Reflexion.sobre.la.estimacion.del.sprint.2.pdf)
 
-* [Estrategia y resultado de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_alarcon2_uniandes_edu_co/ETty2-L7QYlJqFZcrdefEIkBw4tY8bkE9Z5XgTCtzZKRVA?e=kqr6di)
+- [Estrategia de pruebas.pdf](https://github.com/jhosalarcon/MISW-4203/files/15447861/Estrategia.de.pruebas.pdf)
+
 
 * Wiki de micro-optimizaciones: https://uniandes-my.sharepoint.com/:b:/g/personal/ja_alarcon2_uniandes_edu_co/EVR4LVB_kSVIpC-Q4slZRnIBp5fSSUq1BOaEeZMdwPHPDw?e=NMR7IU
